@@ -1,0 +1,168 @@
+{
+  "total_dois": 22,
+  "verified": [],
+  "failed": [
+    "10.1073/pnas.2211549119",
+    "10.1128/ec.00209-14",
+    "10.1038/ncomms11926",
+    "10.1186/s12915-017-0400-8",
+    "10.1038/s42003-019-0436-0",
+    "10.1038/s41598-017-13613-8",
+    "10.1038/ismej.2017.100",
+    "10.1038/s42003-026-10583-4",
+    "10.1016/j.ijbiomac.2025.143105",
+    "10.1126/science.286.5442.1129",
+    "10.1073/pnas.1012842108",
+    "10.1111/nph.16329",
+    "10.1038/s41467-024-52211-x",
+    "10.1111/tpj.15765",
+    "10.1038/s41597-025-05306-z",
+    "10.1111/tpj.70061",
+    "10.1038/s41598-017-04921-0",
+    "10.1073/pnas.0707946105",
+    "10.1111/jpy.12441",
+    "10.3390/biology15141127",
+    "10.1186/1471-2164-13-499",
+    "10.1111/nph.13843"
+  ],
+  "metadata_unavailable": [],
+  "metadata": {},
+  "errors": {
+    "10.1073/pnas.2211549119": {
+      "doi": "10.1073/pnas.2211549119",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1073/pnas.2211549119 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1128/ec.00209-14": {
+      "doi": "10.1128/ec.00209-14",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1128/ec.00209-14 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/ncomms11926": {
+      "doi": "10.1038/ncomms11926",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/ncomms11926 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1186/s12915-017-0400-8": {
+      "doi": "10.1186/s12915-017-0400-8",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1186/s12915-017-0400-8 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s42003-019-0436-0": {
+      "doi": "10.1038/s42003-019-0436-0",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s42003-019-0436-0 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s41598-017-13613-8": {
+      "doi": "10.1038/s41598-017-13613-8",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s41598-017-13613-8 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/ismej.2017.100": {
+      "doi": "10.1038/ismej.2017.100",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/ismej.2017.100 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s42003-026-10583-4": {
+      "doi": "10.1038/s42003-026-10583-4",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s42003-026-10583-4 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1016/j.ijbiomac.2025.143105": {
+      "doi": "10.1016/j.ijbiomac.2025.143105",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1016/j.ijbiomac.2025.143105 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1126/science.286.5442.1129": {
+      "doi": "10.1126/science.286.5442.1129",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1126/science.286.5442.1129 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1073/pnas.1012842108": {
+      "doi": "10.1073/pnas.1012842108",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1073/pnas.1012842108 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1111/nph.16329": {
+      "doi": "10.1111/nph.16329",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1111/nph.16329 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s41467-024-52211-x": {
+      "doi": "10.1038/s41467-024-52211-x",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s41467-024-52211-x (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1111/tpj.15765": {
+      "doi": "10.1111/tpj.15765",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1111/tpj.15765 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s41597-025-05306-z": {
+      "doi": "10.1038/s41597-025-05306-z",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s41597-025-05306-z (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1111/tpj.70061": {
+      "doi": "10.1111/tpj.70061",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1111/tpj.70061 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1038/s41598-017-04921-0": {
+      "doi": "10.1038/s41598-017-04921-0",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1038/s41598-017-04921-0 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1073/pnas.0707946105": {
+      "doi": "10.1073/pnas.0707946105",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1073/pnas.0707946105 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1111/jpy.12441": {
+      "doi": "10.1111/jpy.12441",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1111/jpy.12441 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.3390/biology15141127": {
+      "doi": "10.3390/biology15141127",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.3390/biology15141127 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1186/1471-2164-13-499": {
+      "doi": "10.1186/1471-2164-13-499",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1186/1471-2164-13-499 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    },
+    "10.1111/nph.13843": {
+      "doi": "10.1111/nph.13843",
+      "status": "inconclusive",
+      "error": "HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /api/handles/10.1111/nph.13843 (Caused by NewConnectionError(\"HTTPSConnection(host='doi.org', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+    }
+  },
+  "missing": [],
+  "inconclusive": [
+    "10.1073/pnas.2211549119",
+    "10.1128/ec.00209-14",
+    "10.1038/ncomms11926",
+    "10.1186/s12915-017-0400-8",
+    "10.1038/s42003-019-0436-0",
+    "10.1038/s41598-017-13613-8",
+    "10.1038/ismej.2017.100",
+    "10.1038/s42003-026-10583-4",
+    "10.1016/j.ijbiomac.2025.143105",
+    "10.1126/science.286.5442.1129",
+    "10.1073/pnas.1012842108",
+    "10.1111/nph.16329",
+    "10.1038/s41467-024-52211-x",
+    "10.1111/tpj.15765",
+    "10.1038/s41597-025-05306-z",
+    "10.1111/tpj.70061",
+    "10.1038/s41598-017-04921-0",
+    "10.1073/pnas.0707946105",
+    "10.1111/jpy.12441",
+    "10.3390/biology15141127",
+    "10.1186/1471-2164-13-499",
+    "10.1111/nph.13843"
+  ],
+  "verification_scope": "DOI registration and Crossref metadata, not claim support or retraction screening"
+}

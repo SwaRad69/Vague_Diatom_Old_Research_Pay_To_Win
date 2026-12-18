@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "cobrapy": {
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "computedHash": "dff99adc6031c65dc9875a92f529a1010f64ddb6fe85fb58659dcaac60265f22",
+      "skillPath": "skills/cobrapy/SKILL.md",
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github"
+    },
+    "literature-review": {
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "computedHash": "0bb3bac7e11a08edf1b9deb29db7eca3e33c61b00b9394e0f9b383b9bc55b5c3",
+      "skillPath": "skills/literature-review/SKILL.md",
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github"
+    },
+    "paper-lookup": {
+      "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "computedHash": "b7fc6d2707e85a8f5673923c9bee3c25e6a8a5bc51433b79a09b5bd9f39d8008",
+      "skillPath": "skills/paper-lookup/SKILL.md",
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

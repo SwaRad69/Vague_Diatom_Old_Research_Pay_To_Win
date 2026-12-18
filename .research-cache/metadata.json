@@ -1,0 +1,1953 @@
+{
+  "accessed_on": "2026-12-17",
+  "scope": "Indexed result-card metadata and DOI-normalized included-paper records",
+  "document_status": "Legal public copies were readable as selected sections in the web tool. Original document downloads to the workspace failed at terminal network connection. Bibliographic metadata and paraphrased evidence are cached here.",
+  "selected": [
+    {
+      "title": "A gene family of silicon transporters",
+      "doi": "10.1038/385688b0",
+      "year": 1997,
+      "citation": "Hildebrand et al.",
+      "access_status": "Manual retrieval",
+      "review_depth": "Record only",
+      "evidence_note": "Established the diatom SIT family as a basis for biological silicon uptake.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/9034185/",
+        "https://www.nature.com/articles/385688b0"
+      ]
+    },
+    {
+      "title": "Polycationic peptides from diatom biosilica that direct silica nanosphere formation",
+      "doi": "10.1126/science.286.5442.1129",
+      "year": 1999,
+      "citation": "Kröger et al.",
+      "access_status": "Manual retrieval",
+      "review_depth": "Abstract",
+      "evidence_note": "Purified Cylindrotheca fusiformis silaffins directed silica nanosphere formation in vitro.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/10550045/",
+        "https://openalex.org/works/W2083129881"
+      ]
+    },
+    {
+      "title": "Whole-genome expression profiling of the marine diatom Thalassiosira pseudonana identifies genes involved in silicon bioprocesses",
+      "doi": "10.1073/pnas.0707946105",
+      "year": 2008,
+      "citation": "Mock et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "A genome-wide microarray and proteomics screen nominated Si-associated genes and distinguished responses across limiting nutrients.",
+      "records": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234187/",
+        "https://link.springer.com/article/10.1186/1471-2164-13-499"
+      ]
+    },
+    {
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis",
+      "doi": "10.1073/pnas.1012842108",
+      "year": 2011,
+      "citation": "Scheffel et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract",
+      "evidence_note": "Cingulins associated with girdle-band microrings and isolated rings mineralized in vitro.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/21300899/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3044418/"
+      ]
+    },
+    {
+      "title": "Whole transcriptome analysis of the silicon response of the diatom Thalassiosira pseudonana",
+      "doi": "10.1186/1471-2164-13-499",
+      "year": 2012,
+      "citation": "Shrestha et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract and deposit record",
+      "evidence_note": "A synchronized silicon-starvation and recovery microarray separated candidate silicon-limitation responses from candidate valve-formation responses.",
+      "records": [
+        "https://link.springer.com/article/10.1186/1471-2164-13-499",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE37081"
+      ]
+    },
+    {
+      "title": "Evidence for a regulatory role of diatom silicon transporters in cellular silicon responses",
+      "doi": "10.1128/ec.00209-14",
+      "year": 2015,
+      "citation": "Shrestha and Hildebrand",
+      "access_status": "Public full text",
+      "review_depth": "Abstract",
+      "evidence_note": "SIT1 and SIT2 localized to the plasma membrane and knockdown affected Si uptake or incorporation and starvation responses.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/25380754/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4279021/"
+      ]
+    },
+    {
+      "title": "Direct evidence of the molecular basis for biological silicon transport",
+      "doi": "10.1038/ncomms11926",
+      "year": 2016,
+      "citation": "Knight et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract",
+      "evidence_note": "Reconstituted diatom SIT homologs demonstrated sodium-dependent silicic acid transport.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/27305972/",
+        "https://www.nature.com/articles/ncomms11926"
+      ]
+    },
+    {
+      "title": "The evolution of silicon transporters in diatoms",
+      "doi": "10.1111/jpy.12441",
+      "year": 2016,
+      "citation": "Durkin et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract",
+      "evidence_note": "Homology searches and phylogeny using genomes and marine eukaryote transcriptomes resolved divergent SIT clades.",
+      "records": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/jpy.12441",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129515/"
+      ]
+    },
+    {
+      "title": "Transcript level coordination of carbon pathways during silicon starvation-induced lipid accumulation in the diatom Thalassiosira pseudonana",
+      "doi": "10.1111/nph.13843",
+      "year": 2016,
+      "citation": "Smith et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Expression time courses documented coordinated carbon metabolism and cell-cycle changes during starvation, a confound for gene discovery.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/26844818/",
+        "https://www.osti.gov/pages/servlets/purl/1437597"
+      ]
+    },
+    {
+      "title": "Silicanin-1 is a conserved diatom membrane protein involved in silica biomineralization",
+      "doi": "10.1186/s12915-017-0400-8",
+      "year": 2017,
+      "citation": "Kotzsch et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract",
+      "evidence_note": "Identified Sin1 at the silica deposition vesicle and showed its luminal domain cooperated with long-chain polyamines in vitro.",
+      "records": [
+        "https://link.springer.com/article/10.1186/s12915-017-0400-8",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5525289/"
+      ]
+    },
+    {
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "doi": "10.1038/ismej.2017.100",
+      "year": 2017,
+      "citation": "Kirkham et al.",
+      "access_status": "Public repository copy",
+      "review_depth": "Abstract",
+      "evidence_note": "Targeted deregulation of silacidin expression increased valve diameter.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/28731468/",
+        "https://ueaeprints.uea.ac.uk/id/eprint/64178/"
+      ]
+    },
+    {
+      "title": "Characterization of a New Protein Family Associated With the Silica Deposition Vesicle Membrane Enables Genetic Manipulation of Diatom Silica",
+      "doi": "10.1038/s41598-017-13613-8",
+      "year": 2017,
+      "citation": "Tesson et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "TpSAP1 and TpSAP3 localized to forming silica, and their knockdowns produced distinct valve defects.",
+      "records": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5647440/",
+        "https://www.nature.com/articles/s41598-017-13613-8.pdf"
+      ]
+    },
+    {
+      "title": "Dynamic responses to silicon in Thalasiossira pseudonana - Identification, characterisation and classification of signature genes and their corresponding protein motifs",
+      "doi": "10.1038/s41598-017-04921-0",
+      "year": 2017,
+      "citation": "Brembu et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract and deposit record",
+      "evidence_note": "Silicon shifts and clustering yielded candidate silaffin-like proteins, kinases and a transmembrane family.",
+      "records": [
+        "https://www.nature.com/articles/s41598-017-04921-0",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94329"
+      ]
+    },
+    {
+      "title": "Control of biosilica morphology and mechanical performance by the conserved diatom gene Silicanin-1",
+      "doi": "10.1038/s42003-019-0436-0",
+      "year": 2019,
+      "citation": "Görlich et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Independent Sin1 knockout lines showed reduced biosilica, altered morphology and weaker, less stiff cell walls.",
+      "records": [
+        "https://www.nature.com/articles/s42003-019-0436-0",
+        "https://www.nature.com/articles/s42003-019-0436-0.pdf"
+      ]
+    },
+    {
+      "title": "Dynamic subcellular translocation of V-type H+-ATPase is essential for biomineralization of the diatom silica cell wall",
+      "doi": "10.1111/nph.16329",
+      "year": 2020,
+      "citation": "Yee et al.",
+      "access_status": "Public repository copy",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "VHA subunit localization and pharmacological inhibition support a role for the pump complex during valve mineralization.",
+      "records": [
+        "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16329",
+        "https://escholarship.org/content/qt6p7644z7/qt6p7644z7.pdf"
+      ]
+    },
+    {
+      "title": "Shedding light on silica biomineralization by comparative analysis of the silica-associated proteomes from three diatom species",
+      "doi": "10.1111/tpj.15765",
+      "year": 2022,
+      "citation": "Skeffington et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Cross-species mass spectrometry and homology identified conserved and restricted silica-associated proteins. Selected proteins localized to frustule structures.",
+      "records": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.15765",
+        "https://tud.qucosa.de/en/api/qucosa%3A90619/attachment/ATT-0/"
+      ]
+    },
+    {
+      "title": "The molecular basis for pore pattern morphogenesis in diatom silica",
+      "doi": "10.1073/pnas.2211549119",
+      "year": 2022,
+      "citation": "Heintze et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "SDV proteomics and spectral clustering helped select targets. Independent dAnk1–3 knockouts altered pore patterns.",
+      "records": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894196/pdf/",
+        "https://storre.stir.ac.uk/retrieve/7d11d84d-d74f-495e-8bfb-1b2bcc422a79/pnas.2211549119.pdf"
+      ]
+    },
+    {
+      "title": "Intracellular morphogenesis of diatom silica is guided by local variations in membrane curvature",
+      "doi": "10.1038/s41467-024-52211-x",
+      "year": 2024,
+      "citation": "Aram et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Cryo-electron tomography linked local SDV membrane geometry with formation of silica features.",
+      "records": [
+        "https://www.nature.com/articles/s41467-024-52211-x",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11385223/pdf/"
+      ]
+    },
+    {
+      "title": "Silaffins as functional biomacromolecules in regulating frustule morphogenesis and biosilica properties",
+      "doi": "10.1016/j.ijbiomac.2025.143105",
+      "year": 2025,
+      "citation": "Qiao et al.",
+      "access_status": "Manual retrieval",
+      "review_depth": "Abstract",
+      "evidence_note": "TpSil1 biallelic edits also disrupted TpSil2. TpSil3 perturbation affected size and macropore density. A complete TpSil3 knockout was not recovered.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/40222518/",
+        "https://www.sciencedirect.com/science/article/pii/S0141813025036578"
+      ]
+    },
+    {
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "doi": "10.1038/s41597-025-05306-z",
+      "year": 2025,
+      "citation": "Nenasheva et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract and dataset record",
+      "evidence_note": "Released comparable gene annotations for 49 diatom genomes using BRAKER approaches with different levels of RNA-seq support.",
+      "records": [
+        "https://pubmed.ncbi.nlm.nih.gov/40500266/",
+        "https://www.nature.com/articles/s41597-025-05306-z"
+      ]
+    },
+    {
+      "title": "DiatOmicBase: a versatile gene-centered platform for mining functional omics data in diatom research",
+      "doi": "10.1111/tpj.70061",
+      "year": 2025,
+      "citation": "Villar et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract and resource record",
+      "evidence_note": "Aggregates three species' genome annotations, public RNA-seq, co-expression networks and searches.",
+      "records": [
+        "https://onlinelibrary.wiley.com/doi/10.1111/tpj.70061",
+        "https://www.diatomicsbase.bio.ens.psl.eu/"
+      ]
+    },
+    {
+      "title": "Silicification in the ocean: from molecular pathways to silicifiers' ecology and biogeochemical cycles",
+      "doi": "10.5194/os-21-3427-2025",
+      "year": 2025,
+      "citation": "Closset et al.",
+      "access_status": "Public full text",
+      "review_depth": "Abstract and cited references",
+      "evidence_note": "Synthesizes molecular and ecological work on silicon uptake and silicification. Provides forward citation links to primary gene studies.",
+      "records": [
+        "https://os.copernicus.org/articles/21/3427/2025/"
+      ]
+    },
+    {
+      "title": "Transcriptomic insights into cell-cycle arrest and metabolic adaptation of Skeletonema dohrnii under silicon starvation",
+      "doi": "10.1016/j.algal.2025.104452",
+      "year": 2026,
+      "citation": "Shang et al.",
+      "access_status": "Manual retrieval",
+      "review_depth": "Abstract",
+      "evidence_note": "Silicon starvation RNA-seq identified broad metabolic and cell-cycle responses in a second diatom genus.",
+      "records": [
+        "https://www.sciencedirect.com/science/article/pii/S2211926425005636"
+      ]
+    },
+    {
+      "title": "The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability",
+      "doi": "10.1038/s42003-026-10583-4",
+      "year": 2026,
+      "citation": "Aram et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Knockout valve defects varied with Si availability. The dAnk1/3 double mutant showed inter-rib gaps under depletion.",
+      "records": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652820/pdf/",
+        "https://www.nature.com/articles/s42003-026-10583-4_reference.pdf"
+      ]
+    },
+    {
+      "title": "Comparative Genomic Analysis Uncovers the Evolutionary Basis of Siliceous Cell Wall Formation Across Diverse Lineages",
+      "doi": "10.3390/biology15141127",
+      "year": 2026,
+      "citation": "Jia et al.",
+      "access_status": "Public full text",
+      "review_depth": "Selected full-text sections",
+      "evidence_note": "Orthogroup and phylogenetic comparisons of 57 genomes nominated candidate evolutionary associations across silicifiers.",
+      "records": [
+        "https://www.mdpi.com/2079-7737/15/14/1127",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13403384/"
+      ]
+    },
+    {
+      "title": "Comparative genomics reveals lineage-specific diversification of silicon transporter repertoires in Skeletonema diatoms",
+      "doi": "10.1016/j.algal.2026.105055",
+      "year": 2026,
+      "citation": "Jiang et al.",
+      "access_status": "Manual retrieval",
+      "review_depth": "Abstract",
+      "evidence_note": "Comparative analysis associated Skeletonema lineages with distinct SIT repertoires and did not resolve a clear broad-scale association with surface silicic acid.",
+      "records": [
+        "https://www.sciencedirect.com/science/article/pii/S2211926426005400"
+      ]
+    }
+  ],
+  "retrieved_metadata": [
+    {
+      "url": "https://academic.oup.com/ismej/article/11/11/2452/7537837",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://academic.oup.com/ismej/issue/11/11",
+      "title": "Volume 11 Issue 11 | The ISME Journal | Oxford Academic",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://academic.oup.com/ismej/issue/11/11?browseBy=volume",
+      "title": "Volume 11 Issue 11 | The ISME Journal | Oxford Academic",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://academic.oup.com/mbe/article/33/12/3226/2450103",
+      "title": "The Evolution of Silicon Transport in Eukaryotes",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/e5ba4724-daa0-44d9-ba85-4e55074acc14/content",
+      "title": "untitled",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.05467",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "result_groups": [
+        "r3_3",
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00065",
+      "title": "[2609.00065] Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "result_groups": [
+        "exact0"
+      ]
+    },
+    {
+      "url": "https://asknature.org/strategy/protein-directs-silica-growth/",
+      "title": "Protein Directs Silica Growth — Biological Strategy — AskNature",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://cir.nii.ac.jp/crid/1363951795915858816",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://cora.ucc.ie/server/api/core/bitstreams/7b9cd3c8-bdf1-4d01-9301-1dcf90c50210/content",
+      "title": "Title  | Development of sustainable biomimetic syntheses of spherical",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://cris.fau.de/publications/272842570/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana - FAU CRIS",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.3bk3j9kr4",
+      "title": "Dryad | Data: Decoupling silicon metabolism from carbon and nitrogen assimilation poises diatoms to exploit episodic nutrient pulses in a coastal upwelling system",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://datasetcatalog.nlm.nih.gov/searchResults?filters=agent%3AHoff%252C%2520Katharina&page=1&size=10&sort=rel",
+      "title": "Search Results | NLM Dataset Catalog",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://datasetcatalog.nlm.nih.gov/searchResults?filters=agent%3AWebster%252C%2520Cynthia%2520N.&page=1&size=10&sort=rel",
+      "title": "Search Results | NLM Dataset Catalog",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://dspace.stir.ac.uk/retrieve/7d11d84d-d74f-495e-8bfb-1b2bcc422a79/pnas.2211549119.pdf",
+      "title": "The molecular basis for pore pattern morphogenesis in diatom silica",
+      "result_groups": [
+        "chain3"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Biomineralization",
+      "title": "Biomineralization",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diatom",
+      "title": "Diatom",
+      "result_groups": [
+        "r1_0",
+        "round2",
+        "r3_0",
+        "r3_1",
+        "r3_3",
+        "r3_4",
+        "chain4",
+        "close0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_sequenced_algae_genomes",
+      "title": "List of sequenced algae genomes",
+      "result_groups": [
+        "r1_0",
+        "round2"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marine_protists",
+      "title": "Marine protists",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Phaeodactylum",
+      "title": "Phaeodactylum",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Protist_shell",
+      "title": "Protist shell",
+      "result_groups": [
+        "r3_3",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Silicatein",
+      "title": "Silicatein",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siliceous_ooze",
+      "title": "Siliceous ooze",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Silicon",
+      "title": "Silicon",
+      "result_groups": [
+        "r3_0",
+        "r3_1",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sponge_spicule",
+      "title": "Sponge spicule",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thalassiosira",
+      "title": "Thalassiosira",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thalassiosira_pseudonana",
+      "title": "Thalassiosira pseudonana",
+      "result_groups": [
+        "r1_0",
+        "r3_0",
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://escholarship.org/content/qt6p7644z7/qt6p7644z7.pdf",
+      "title": "UC San Diego",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://escholarship.org/uc/item/3t6445db",
+      "title": "The versatile role of V-type ATPases in the physiology of marine diatoms",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bacillariophyta",
+      "title": "Bacillariophyta",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Thalassiosira_pseudonana",
+      "title": "Thalassiosira pseudonana",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://github.com/Gaius-Augustus/Diatom_annotation_scripts",
+      "title": "GitHub - Gaius-Augustus/Diatom_annotation_scripts: Helper scripts to prepare a functionally decorated BRAKER output file for upload to NCBI Genomes · GitHub",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://hypothes.is/search?page=41&q=5%5B%5D",
+      "title": "Hypothesis",
+      "result_groups": [
+        "chain7"
+      ]
+    },
+    {
+      "url": "https://hypothes.is/search?page=8&q=already-known%C2%A0November+focal",
+      "title": "Hypothesis",
+      "result_groups": [
+        "chain7"
+      ]
+    },
+    {
+      "url": "https://iris.univpm.it/retrieve/50df3ee6-d1d2-4794-a05e-81320db9a17d/Closset_Silicification-cean-molecular-pathways_2025.pdf",
+      "title": "Ocean Sci., 21, 3427–3470, 2025",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Choanoflagellata",
+      "title": "Choanoflagellata",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://journal.asu.ru/biol/article/view/17722",
+      "title": "Differential expression of the multiplicated silicon transporter genes at different stages of morphogenesis of daughter frustule of the freshwater diatom Ulnaria acus",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://journals.asm.org/doi/pdf/10.1128/ec.00209-14",
+      "title": "Evidence for a Regulatory Role of Diatom Silicon Transporters in Cellular Silicon Responses",
+      "result_groups": [
+        "r3_1",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://lassb.abudhabi.nyu.edu/",
+      "title": "A2S2 Group | Algal Genomics & AI | NYU Abu Dhabi",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s44289-026-00196-4",
+      "title": "CRISPR-enabled functional genomics in marine biodiversity: from gene function to ecological applications",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/1471-2164-13-499",
+      "title": "Whole transcriptome analysis of the silicon response of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "r1_0",
+        "exact1",
+        "vlast0",
+        "vm"
+      ]
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12915-017-0400-8",
+      "title": "Silicanin-1 is a conserved diatom membrane protein involved in silica biomineralization",
+      "result_groups": [
+        "r3_1",
+        "d0"
+      ]
+    },
+    {
+      "url": "https://mlml.sjsu.edu/biooce/publications/",
+      "title": "Publications – Biological Oceanography",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/download-genome/",
+      "title": "Download a genome data package",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.13843",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation-induced lipid accumulation in the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.16329",
+      "title": "Dynamic subcellular translocation of V-type H+-ATPase is essential for biomineralization of the diatom silica cell wall",
+      "result_groups": [
+        "close0",
+        "d0"
+      ]
+    },
+    {
+      "url": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71757",
+      "title": "RNA virus-induced metabolic reprogramming in a bloom-forming marine diatom",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://nph.onlinelibrary.wiley.com/doi/abs/10.1111/nph.13843",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation-induced lipid accumulation in the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://nph.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nph.13843",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/jpy.12441",
+      "title": "The evolution of silicon transporters in diatoms",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/tpj.14309",
+      "title": "Distinct genome-wide alternative polyadenylation during the response to silicon availability in the marine diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/tpj.15765",
+      "title": "Shedding light on silica biomineralization by comparative analysis of the silica-associated proteomes from three diatom species",
+      "result_groups": [
+        "r3_1",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/tpj.70061",
+      "title": "<fc>DiatOmicBase</fc>: a versatile gene‐centered platform for mining functional omics data in diatom research - Villar - 2025 - The Plant Journal - Wiley Online Library",
+      "result_groups": [
+        "exact1"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jpy.12441",
+      "title": "The evolution of silicon transporters in diatoms",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tpj.15765",
+      "title": "Shedding light on silica biomineralization by comparative analysis of the silica-associated proteomes from three diatom species",
+      "result_groups": [
+        "r3_1",
+        "verify1",
+        "exact1",
+        "vlast0",
+        "v2final",
+        "d0"
+      ]
+    },
+    {
+      "url": "https://openalex.org/W2051266025",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://openalex.org/W2282125997",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation‐induced lipid accumulation in the diatom <i><scp>T</scp>halassiosira pseudonana</i>",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://openalex.org/W2737254237",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom <i>Thalassiosira pseudonana</i>",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://openalex.org/W4411202012",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://openalex.org/works/W2083129881",
+      "title": "Polycationic Peptides from Diatom Biosilica That Direct Silica Nanosphere Formation | OpenAlex",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://openurl.ebsco.com/results?bquery=AU+Smith%2C+Sarah&page=1&sid=ebsco%3Aocu_results%3Acache",
+      "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://openurl.ebsco.com/results?bquery=IS+0028-646X+AND+VI+225+AND+IP+6+AND+DT+2020&link_origin=&searchDescription=New+Phytologist%2C+2020%2C+Vol+225%2C+Issue+6&sid=ebsco%3Aocu%3Arecord",
+      "title": "Search Results | Scholarly Articles, Journals, and E-Books | EBSCOhost",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://orcid.org/0000-0002-4533-8860",
+      "title": "ORCID",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://orcid.org/0000-0003-3318-9578",
+      "title": "ORCID",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://os.copernicus.org/articles/21/3427/2025/",
+      "title": "Silicification in the ocean: from molecular pathways to silicifiers' ecology and biogeochemical cycles",
+      "result_groups": [
+        "r3_3",
+        "verify2",
+        "exact0",
+        "vlast0",
+        "vm",
+        "v2final",
+        "finish2"
+      ]
+    },
+    {
+      "url": "https://ouci.dntb.gov.ua/en/works/lDBY0JY7/",
+      "title": "Silicon in Plants",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/1e96/f745d9fdd27a96cf8a00226b88d96e50f4a8.pdf",
+      "title": "Diatom-Specific Oligosaccharide and Polysaccharide Structures Help to Unravel Biosynthetic Capabilities in Diatoms",
+      "result_groups": [
+        "chain5"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/5dd9/c2647a82051b36ee621d81f8f08daa57c513.pdf",
+      "title": "Nanoengineered Silica-Based Biomaterials for Regenerative Medicine",
+      "result_groups": [
+        "chain5"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/6b18/ada225305de84756a8d81e8a39ec7720cb43.pdf",
+      "title": "Optimizing the Production of Biodiesel Using Lipase Entrapped in Biomimetic Silica",
+      "result_groups": [
+        "chain5"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/791c/8bc31cd29bac6388aa87b320a105f90d5bb3.pdf",
+      "title": "Biomineralization in cement and concrete research",
+      "result_groups": [
+        "chain5"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/bce4/778cd1b66ba9496648e972b507b0898f7912.pdf",
+      "title": "RESEARCH ARTICLE |",
+      "result_groups": [
+        "chain3",
+        "chain5",
+        "close1"
+      ]
+    },
+    {
+      "url": "https://pdfs.semanticscholar.org/cd93/1dc18aa64bd4e891843ea891123cdeb105ce.pdf",
+      "title": "Exploiting Silica-Binding and Silica-Formin",
+      "result_groups": [
+        "chain5"
+      ]
+    },
+    {
+      "url": "https://plantcompgenomics.com/publications/",
+      "title": "Publications – compgenomics",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://plymsea.ac.uk/id/eprint/7699/1/msw209.pdf",
+      "title": "The Evolution of Silicon Transport in Eukaryotes",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077189/",
+      "title": "Improving the genome and proteome annotations of the marine model diatom Thalassiosira pseudonana using a proteogenomics strategy",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11385223/pdf/",
+      "title": "Intracellular morphogenesis of diatom silica is guided by local variations in membrane curvature",
+      "result_groups": [
+        "round2",
+        "close2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11733937/pdf/",
+      "title": "bm4c00674 1..42",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11960938/pdf/",
+      "title": "Diatom heterotrophy on brown algal polysaccharides emerged through horizontal gene transfer, gene duplication, and neofunctionalization",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12159174/",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "result_groups": [
+        "r3_4",
+        "chain6",
+        "verify2",
+        "vm"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12159174/pdf/",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12746419/pdf/",
+      "title": "cr5c00659 1..70",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13403384/",
+      "title": "Comparative Genomic Analysis Uncovers the Evolutionary Basis of Siliceous Cell Wall Formation Across Diverse Lineages",
+      "result_groups": [
+        "round2",
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13643027/",
+      "title": "The Ratio of Silicon to Chitin in Diatom Cell Walls Influences Their Resilience to Environmental Stress",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652820/",
+      "title": "The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability",
+      "result_groups": [
+        "r3_0",
+        "verify0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652820/pdf/",
+      "title": "The morphogenetic activity of dAnk genes in the diatom Thalassiosira pseudonana is sensitive to Si availability",
+      "result_groups": [
+        "r3_0",
+        "close2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234187/",
+      "title": "Whole-genome expression profiling of the marine diatom Thalassiosira pseudonana identifies genes involved in silicon bioprocesses",
+      "result_groups": [
+        "r1_0",
+        "round2",
+        "r3_2",
+        "r3_3",
+        "exact2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3044418/",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis",
+      "result_groups": [
+        "r3_1",
+        "chain4",
+        "vm",
+        "v2final"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3574361/",
+      "title": "A family of diatom-like silicon transporters in the siliceous loricate choanoflagellates",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4279021/",
+      "title": "Evidence for a Regulatory Role of Diatom Silicon Transporters in Cellular Silicon Responses",
+      "result_groups": [
+        "r1_0",
+        "r3_4",
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4557024/pdf/",
+      "title": "Silaffins in Silica Biomineralization and Biomimetic Silica",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5067629/pdf/",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation&#x2010;induced lipid accumulation in the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "r1_0",
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5100055/",
+      "title": "The Evolution of Silicon Transport in Eukaryotes",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5100055/pdf/",
+      "title": "OP-MOLB160211 3226..3248",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5124317/pdf/",
+      "title": "Genome and methylome of the oleaginous diatom Cyclotella cryptica reveal genetic flexibility toward a high lipid phenotype",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129515/",
+      "title": "The evolution of silicon transporters in diatoms",
+      "result_groups": [
+        "r3_3",
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5129515/pdf/",
+      "title": "The evolution of silicon transporters in diatoms",
+      "result_groups": [
+        "r3_3",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5501833/",
+      "title": "Dynamic responses to silicon in Thalasiossira pseudonana - Identification, characterisation and classification of signature genes and their corresponding protein motifs",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5525289/pdf/",
+      "title": "Silicanin-1 is a conserved diatom membrane protein involved in silica biomineralization",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561644/",
+      "title": "Development of a silicon limitation inducible expression system for recombinant protein production in the centric diatoms Thalassiosira pseudonana and Cyclotella cryptica",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561644/pdf/",
+      "title": "Development of a silicon limitation inducible expression system for recombinant protein production in the centric diatoms Thalassiosira pseudonana and Cyclotella cryptica",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5599023/",
+      "title": "Differential cellular responses associated with oxidative stress and cell fate decision under nitrate and phosphate limitations in Thalassiosira pseudonana: Comparative proteomics",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5647440/",
+      "title": "Characterization of a New Protein Family Associated With the Silica Deposition Vesicle Membrane Enables Genetic Manipulation of Diatom Silica",
+      "result_groups": [
+        "r3_0",
+        "r3_1",
+        "verify1",
+        "exact1",
+        "vlast0",
+        "vm",
+        "d0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5649158/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5649158/pdf/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5865130/pdf/",
+      "title": "Diatom frustules protect DNA from ultraviolet light",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6114903/pdf/",
+      "title": "A family of silicon transporter structural genes in a pennate diatom Synedra ulna subsp. danica (K#_#x00FC;tz.) Skabitsch",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6246746/",
+      "title": "Quantitative Proteomics Reveals Common and Specific Responses of a Marine Diatom Thalassiosira pseudonana to Different Macronutrient Deficiencies",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6246746/pdf/",
+      "title": "Quantitative Proteomics Reveals Common and Specific Responses of a Marine Diatom Thalassiosira pseudonana to Different Macronutrient Deficiencies",
+      "result_groups": [
+        "r1_0",
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9136054/",
+      "title": "Recent Progress on Systems and Synthetic Biology of Diatoms for Improving Algal Productivity",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9136054/pdf/",
+      "title": "fbioe-2022-908804 1..15",
+      "result_groups": [
+        "round2",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894196/",
+      "title": "The molecular basis for pore pattern morphogenesis in diatom silica",
+      "result_groups": [
+        "chain3",
+        "verify0"
+      ]
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894196/pdf/",
+      "title": "PNAS | RESEARCH ARTICLE | BIOCHEMISTRY",
+      "result_groups": [
+        "r3_1",
+        "chain3",
+        "exact0",
+        "vlast0",
+        "vm",
+        "v2final",
+        "close2",
+        "d0",
+        "finish2"
+      ]
+    },
+    {
+      "url": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD026496",
+      "title": "ProteomeXchange Dataset PXD026496",
+      "result_groups": [
+        "round2",
+        "r3_1",
+        "exact1"
+      ]
+    },
+    {
+      "url": "https://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD033943",
+      "title": "ProteomeXchange Dataset PXD033943",
+      "result_groups": [
+        "close1"
+      ]
+    },
+    {
+      "url": "https://public-pages-files-2025.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1291294/pdf",
+      "title": "Decoupling silicon metabolism from carbon and nitrogen assimilation poises diatoms to exploit episodic nutrient pulses in a coastal upwelling system",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://public-pages-files-2025.frontiersin.org/research-topics/5364/pdf",
+      "title": "Biogeochemistry and Genomics of Silicification and Silicifiers",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10550045/",
+      "title": "Polycationic peptides from diatom biosilica that direct silica nanosphere formation.",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16207702/",
+      "title": "Identification of proteins from a cell wall fraction of the diatom Thalassiosira pseudonana: insights into silica structure formation.",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21300899/",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis.",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22530967/",
+      "title": "Expression, purification, and reconstitution of a diatom silicon transporter.",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23407828/",
+      "title": "A family of diatom-like silicon transporters in the siliceous loricate choanoflagellates.",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25380754/",
+      "title": "Evidence for a regulatory role of diatom silicon transporters in cellular silicon responses.",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26844818/",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation-induced lipid accumulation in the diatom Thalassiosira pseudonana.",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27305972/",
+      "title": "Direct evidence of the molecular basis for biological silicon transport.",
+      "result_groups": [
+        "r3_1",
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27729397/",
+      "title": "The Evolution of Silicon Transport in Eukaryotes.",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28731468/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana.",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30487787/",
+      "title": "Quantitative Proteomics Reveals Common and Specific Responses of a Marine Diatom Thalassiosira pseudonana to Different Macronutrient Deficiencies.",
+      "result_groups": [
+        "r3_2",
+        "verify2"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40222518/",
+      "title": "Silaffins as functional biomacromolecules in regulating frustule morphogenesis and biosilica properties.",
+      "result_groups": [
+        "chain7"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40500266/",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade.",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9034185/",
+      "title": "A gene family of silicon transporters.",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://pubs.acs.org/doi/full/10.1021/acs.biomac.4c00674",
+      "title": "a Mechanistic Understanding of Silicification",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://research-portal.uea.ac.uk/en/publications/a-role-for-the-cell-wall-protein-silacidin-in-cell-size-of-the-di/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B0%D1%82%D0%BE%D0%BC%D0%BE%D0%B2%D1%8B%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B8",
+      "title": "Диатомовые водоросли",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://storre.stir.ac.uk/bitstream/1893/35337/1/pnas.2211549119.pdf",
+      "title": "BIOCHEMISTRY",
+      "result_groups": [
+        "chain3"
+      ]
+    },
+    {
+      "url": "https://storre.stir.ac.uk/retrieve/7d11d84d-d74f-495e-8bfb-1b2bcc422a79/pnas.2211549119.pdf",
+      "title": "The molecular basis for pore pattern morphogenesis in diatom silica",
+      "result_groups": [
+        "chain3"
+      ]
+    },
+    {
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=901169",
+      "title": "Hildebrand, M., B.E. Volcani, W. Gassmann, and J.I. Schroeder, 1997. A gene family of silicon transporters. Nature 385, 688-689.",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://tu-dresden.de/cmcb/bcube/forschungsgruppen/kroeger/publications",
+      "title": "Publications — Center for Molecular Bioengineering (B CUBE) — TU Dresden",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://tu-dresden.de/cmcb/bcube/forschungsgruppen/kroeger/publications?set_language=de",
+      "title": "Publikationen — Center for Molecular Bioengineering (B CUBE) — TU Dresden",
+      "result_groups": [
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://tud.qucosa.de/en/api/qucosa%3A90619/attachment/ATT-0/",
+      "title": "Shedding light on silica biomineralization by comparative analysis of the silica-associated proteomes from three diatom species",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://tud.qucosa.de/landing-page/https%3A%2F%2Ftud.qucosa.de%2Fapi%2Fqucosa%253A78691%2Fmets/",
+      "title": "Morphogenesis and Protein Composition of Valve Silica Deposition Vesicles from Diatoms",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/64178/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/64178/4/ismej2017100a.pdf",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/128822339/Profiling_of_the_silica_induced_molecular_events_in_lung_epithelial_cells_using_the_RNA_Seq_approach",
+      "title": "Profiling of the silica-induced molecular events in lung epithelial cells using the RNA-Seq approach",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/144668550/Decoupling_silicon_metabolism_from_carbon_and_nitrogen_assimilation_poises_diatoms_to_exploit_episodic_nutrient_pulses_in_a_coastal_upwelling_system",
+      "title": "Decoupling silicon metabolism from carbon and nitrogen assimilation poises diatoms to exploit episodic nutrient pulses in a coastal upwelling system",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.academia.edu/58776623/Dynamic_responses_to_silicon_in_Thalasiossira_pseudonana_Identification_characterisation_and_classification_of_signature_genes_and_their_corresponding_protein_motifs",
+      "title": "Dynamic responses to silicon in Thalasiossira pseudonana - Identification, characterisation and classification of signature genes and their corresponding protein motifs",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.bco-dmo.org/dataset/918841/Dataset_description.pdf",
+      "title": "Diatom (Thalassiosira pseudonana) physiological data from",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://www.bco-dmo.org/publication/764884",
+      "title": "BCO-DMO",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.01.19.700231v2.full",
+      "title": "Co-option of Lysosomal Machinery for Sponge Biosilicification",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.diatomicsbase.bio.ens.psl.eu/",
+      "title": "DiatOmicBase",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://www.diatomicsbase.bio.ens.psl.eu/resources/species/thalassiosira_pseudonana_resources",
+      "title": "Resources",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2018.00022/full",
+      "title": "Competition between Silicifiers and Non-silicifiers in the Past and Present Ocean and Its Evolutionary Impacts",
+      "result_groups": [
+        "r3_3"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2018.00125/pdf",
+      "title": "Understanding Diatom Cell Wall Silicification—Moving Forward",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.02761/full",
+      "title": "Quantitative Proteomics Reveals Common and Specific Responses of a Marine Diatom Thalassiosira pseudonana to Different Macronutrient Deficiencies",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2018.02761/pdf",
+      "title": "ORIGINAL RESEARCH",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/photobiology/articles/10.3389/fphbi.2026.1912296/full",
+      "title": "Diatom cell-specific silica production as a morphological adjustment to high growth irradiance",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1006072/pdf?isPublishedV2=false",
+      "title": "Targeting motifs in frustule-associated proteins from the centric diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.genomicscience.energy.gov/recent-publications/",
+      "title": "Research Publications - Genomic Science Program",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.jcvi.org/publications?keys=&page=86",
+      "title": "Publications | J. Craig Venter Institute",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.jcvi.org/publications/transcript-level-coordination-carbon-pathways-during-silicon-starvation-induced-lipid",
+      "title": "Transcript level coordination of carbon pathways during silicon starvation-induced lipid accumulation in the diatom Thalassiosira pseudonana. | J. Craig Venter Institute",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.jstor.org/stable/e27001046",
+      "title": "Vol. 225, No. 6, March 2020 of The New Phytologist | JSTOR",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://www.koreascience.or.kr/article/JAKO202414357607720.do",
+      "title": "Differential expression of silicon transporter genes in frustule formation of the marine diatom Thalassiosira eccentrica LIMS-PS-3165",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.lemonde.fr/sciences/article/2025/02/24/les-diatomees-joyaux-des-oceans-et-sources-d-oxygene_6562067_1650684.html",
+      "title": "Les diatomées, joyaux des océans et sources d'oxygène",
+      "result_groups": [
+        "r1_0",
+        "round2",
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://www.mdpi.com/1422-0067/20/10/2540/xml",
+      "title": "Quantitative Proteomic Analysis Reveals Novel Insights into Intracellular Silicate Stress-Responsive Mechanisms in the Diatom Skeletonema dohrnii",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://www.mdpi.com/2079-7737/15/14/1127",
+      "title": "Comparative Genomic Analysis Uncovers the Evolutionary Basis of Siliceous Cell Wall Formation Across Diverse Lineages",
+      "result_groups": [
+        "round2",
+        "r3_0",
+        "verify1"
+      ]
+    },
+    {
+      "url": "https://www.mdpi.com/2079-7737/15/23/2282",
+      "title": "Effects of Nitrate Enrichment on Growth, Elemental Composition and Macromolecular Content of Thalassiosira pseudonana",
+      "result_groups": [
+        "r3_2"
+      ]
+    },
+    {
+      "url": "https://www.mendeley.com/catalogue/377fbfed-eac8-3873-8bfa-11ce10bd783f/",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://www.mpimp-golm.mpg.de/1358439/Pub_Leader_Scheffel_persons97376",
+      "title": "Publications of André Scheffel | Max Planck Institute of Molecular Plant Physiology",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.mpimp-golm.mpg.de/1749288/Pub_Leader_Scheffel_persons97376",
+      "title": "Publikationen von André Scheffel | Max-Planck-Institut für Molekulare Pflanzenphysiologie",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/385688b0",
+      "title": "A gene family of silicon transporters",
+      "result_groups": [
+        "close0"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/ismej2017100",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/ismej2017100.pdf",
+      "title": "A role for the cell-wall protein silacidin in cell size of the diatom Thalassiosira pseudonana",
+      "result_groups": [
+        "chain0"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/ncomms11926",
+      "title": "Direct evidence of the molecular basis for biological silicon transport",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/ncomms11926.pdf",
+      "title": "Direct evidence of the molecular basis for biological silicon transport",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-021-24944-6.pdf",
+      "title": "Structural evidence for extracellular silica formation by diatoms",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-024-52211-x",
+      "title": "Intracellular morphogenesis of diatom silica is guided by local variations in membrane curvature",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-024-52211-x.pdf",
+      "title": "Intracellular morphogenesis of diatom silica is guided by local variations in membrane curvature",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41597-025-05306-z",
+      "title": "Annotation of protein-coding genes in 49 diatom genomes from the Bacillariophyta clade",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-017-04921-0",
+      "title": "Dynamic responses to silicon in Thalasiossira pseudonana - Identification, characterisation and classification of signature genes and their corresponding protein motifs",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s41598-017-13613-8.pdf",
+      "title": "Characterization of a New Protein Family Associated With the Silica Deposition Vesicle Membrane Enables Genetic Manipulation of Diatom Silica",
+      "result_groups": [
+        "r3_1",
+        "v2final"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s42003-019-0436-0",
+      "title": "Control of biosilica morphology and mechanical performance by the conserved diatom gene Silicanin-1",
+      "result_groups": [
+        "r1_0",
+        "r3_0",
+        "r3_1"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s42003-019-0436-0.pdf",
+      "title": "Control of biosilica morphology and mechanical performance by the conserved diatom gene Silicanin-1",
+      "result_groups": [
+        "r1_0",
+        "exact0",
+        "vlast0",
+        "vm",
+        "v2final",
+        "close2"
+      ]
+    },
+    {
+      "url": "https://www.nature.com/articles/s42003-026-10583-4_reference.pdf",
+      "title": "# Introduction",
+      "result_groups": [
+        "r3_0",
+        "chain4",
+        "exact0",
+        "vlast0",
+        "vm",
+        "v2final"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/33251",
+      "title": "Phaeodactylum tricornutum CCAP 1055/1 (ID 33251) - BioProject - NCBI",
+      "result_groups": [
+        "r3_2",
+        "close1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA304348",
+      "title": "Thalassiosira pseudonana (ID 304348) - BioProject - NCBI",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA369386",
+      "title": "Thalassiosira pseudonana (ID 369386) - BioProject - NCBI",
+      "result_groups": [
+        "chain1",
+        "close1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-packages/genome/",
+      "title": "NCBI Datasets Genome Package",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000150955.2/",
+      "title": "Checking your browser - reCAPTCHA",
+      "result_groups": [
+        "verify2"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_037355855.1/",
+      "title": "Pseudo-nitzschia pungens genome assembly ASM3735585v1 - NCBI - NLM",
+      "result_groups": [
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/gds?LinkName=bioproject_gds&from_uid=369386",
+      "title": "Hallmarks of the dynamic responses to silica in Thalassiosira pseudonana - Identification, characterization and classification of signature genes and their corresponding motifs - - GEO DataSets - NCBI",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/gdv/?org=thalassiosira-pseudonana-ccmp1335",
+      "title": "NCBI Genome Data Viewer",
+      "result_groups": [
+        "r3_2",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL22991",
+      "title": "GEO Accession viewer",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75460",
+      "title": "GEO Accession viewer",
+      "result_groups": [
+        "r1_0",
+        "chain2",
+        "verify2",
+        "exact1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94329",
+      "title": "GEO Accession viewer",
+      "result_groups": [
+        "r1_0",
+        "r3_4",
+        "chain1",
+        "verify2",
+        "exact1",
+        "v2final"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2473234",
+      "title": "GEO Accession viewer",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM910345",
+      "title": "GEO Accession viewer",
+      "result_groups": [
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.omicsdi.org/dataset/geo/GSE75460",
+      "title": "GSE75460 - Transcript level coordination of carbon pathways during silicon-starvation induced lipid accumulation in the diatom Thalassiosira pseudonana - OmicsDI",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.omicsdi.org/dataset/geo/GSE94329",
+      "title": "GSE94329 - Hallmarks of the dynamic responses to silica in Thalassiosira pseudonana - Identification, characterization and classification of signature genes and their corresponding motifs - OmicsDI",
+      "result_groups": [
+        "chain1"
+      ]
+    },
+    {
+      "url": "https://www.osti.gov/pages/servlets/purl/1437597",
+      "title": "Transcript level coordination of carbon p",
+      "result_groups": [
+        "chain2"
+      ]
+    },
+    {
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2211549119",
+      "title": "PNAS",
+      "result_groups": [
+        "exact0"
+      ]
+    },
+    {
+      "url": "https://www.researchgate.net/publication/49817099_Nanopatterned_protein_microrings_from_a_diatom_that_direct_silica_morphogenesis",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.science.gov/topicpages/t/transcriptional%2Bregulatory%2Bpathways",
+      "title": "transcriptional regulatory pathways: Topics by Science.gov",
+      "result_groups": [
+        "chain7"
+      ]
+    },
+    {
+      "url": "https://www.science.org/doi/10.1126/science.286.5442.1129",
+      "title": "Polycationic Peptides from Diatom Biosilica That Direct Silica Nanosphere Formation | Science",
+      "result_groups": [
+        "finish2"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025556425001105",
+      "title": "Modelling the impact of organic molecules and phosphate ions on biosilica pattern formation in diatoms",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0141813025036578",
+      "title": "Silaffins as functional biomacromolecules in regulating frustule morphogenesis and biosilica properties",
+      "result_groups": [
+        "r3_0"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304420325000271",
+      "title": "Diatom-driven processes lead to the assimilation of elements from silicate minerals into their frustules",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211926425005636",
+      "title": "Transcriptomic insights into cell-cycle arrest and metabolic adaptation of Skeletonema dohrnii under silicon starvation",
+      "result_groups": [
+        "round2",
+        "r3_4"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211926426005400",
+      "title": "Comparative genomics reveals lineage-specific diversification of silicon transporter repertoires in Skeletonema diatoms",
+      "result_groups": [
+        "r3_3",
+        "chain6"
+      ]
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772737824000385",
+      "title": "Bioinspired cell silicification of the model diatom Phaeodactylum tricornutum and its effects on cell metabolism",
+      "result_groups": [
+        "round2"
+      ]
+    },
+    {
+      "url": "https://www.sciexplor.com/search_articles?current=3&order=Latest&pageSize=80",
+      "title": "Science Exploration Press",
+      "result_groups": [
+        "chain7"
+      ]
+    },
+    {
+      "url": "https://www.scilit.com/publications/e258818b172db152824f18c99586005b",
+      "title": "Nanopatterned protein microrings from a diatom that direct silica morphogenesis | Scilit",
+      "result_groups": [
+        "chain4"
+      ]
+    },
+    {
+      "url": "https://www.uniprot.org/proteomes/UP000001449",
+      "title": "Thalassiosira pseudonana (Marine diatom) | Proteomes",
+      "result_groups": [
+        "r1_0"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/records/13745091",
+      "title": "Gene Annotations of 49 Bacillariophyta Genome Assemblies",
+      "result_groups": [
+        "chain6",
+        "close1",
+        "d0",
+        "finish2"
+      ]
+    },
+    {
+      "url": "https://zenodo.org/records/13767023",
+      "title": "Gene Annotations of 49 Bacillariophyta Genome Assemblies | Zenodo",
+      "result_groups": [
+        "d0"
+      ]
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E7%A1%85",
+      "title": "硅",
+      "result_groups": [
+        "r3_3"
+      ]
+    }
+  ],
+  "direct_request_failures": [
+    "Terminal curl: connectivity failure for OpenAlex, Semantic Scholar, PubMed E-utilities, Crossref, Europe PMC, Nature, PMC, Wiley, MDPI and three university repository hosts.",
+    "Web tool: API search URLs and several DOI resolver/HTML attempts unavailable. Indexed publisher, repository and registry records supplied usable alternatives."
+  ]
+}

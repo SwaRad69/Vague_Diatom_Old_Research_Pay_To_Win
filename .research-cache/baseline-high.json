@@ -1,0 +1,369 @@
+{
+  "python": "3.13.14",
+  "cobrapy": "0.32.1",
+  "libsbml": "5.22.0",
+  "optlang": "1.9.1",
+  "solver": "glpk",
+  "solver_feasibility_tolerance": 1e-08,
+  "model_id": "iTps1432",
+  "model_name": "Thalassiosira pseudonana CCMP 1335, acclimated to 200 umol photons m-2 s-1",
+  "sha256": "c25f8d34b4e7256de10db66c3e7fff6f3737fc29fbf9c18dc1ab60efd10d7d5e",
+  "counts": {
+    "reactions": 6079,
+    "metabolites": 2792,
+    "genes": 1432
+  },
+  "original_objective": {
+    "DM_biomass_c": 4.0
+  },
+  "original_direction": "max",
+  "original_reactions": {
+    "DM_biomass_c": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "biomass_c --> "
+    },
+    "biomass_frustule_c": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "12.2695460368773 sio4h4_c --> biomass_bSi_c + 9.95060183590749 h2o_c"
+    },
+    "EX_sio4h4_e": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "sio4h4_e --> "
+    },
+    "SIO4H4t_e": {
+      "bounds": [
+        -10000.0,
+        10000.0
+      ],
+      "equation": "na1_e + sio4h4_e <=> na1_c + sio4h4_c"
+    },
+    "EX_co2_e": {
+      "bounds": [
+        -10000.0,
+        10000.0
+      ],
+      "equation": "co2_e <=> "
+    },
+    "EX_hco3_e": {
+      "bounds": [
+        -10000.0,
+        10000.0
+      ],
+      "equation": "hco3_e <=> "
+    },
+    "EX_o2_e": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "o2_e --> "
+    },
+    "EX_no3_e": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "no3_e --> "
+    },
+    "EX_pi_e": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "pi_e --> "
+    },
+    "PSII_u": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "2.0 h2o_u + 3.99998738068 h_h + 4.0 p680_exc_u + 1.99999369034 pq_u + 6.30966e-06 ps2d1_u --> 4.0 h_u + o2_u + 4.0 p680_u + 1.99999369034 pqh2_u + 6.30966e-06 ps2d1_exc_u"
+    },
+    "ATPM_c": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "atp_c + h2o_c --> adp_c + h_c + pi_c"
+    },
+    "bof200_c": {
+      "bounds": [
+        0.0,
+        10000.0
+      ],
+      "equation": "0.040107688192403 biomass_bSi_c + 0.0386109386971975 biomass_chitin_c + 0.491157805381128 biomass_chryso_c + 0.00450057342603014 biomass_dna_c + 0.000540516257336254 biomass_faa_c + 0.0922051581279416 biomass_mem_lipids_c + 0.0314296271224264 biomass_osmo_c + 0.0205389759418844 biomass_pigm_h + 0.0261932971073699 biomass_poly_c + 0.0131187748713088 biomass_polyp_c + 0.183365531322336 biomass_prot_c + 0.0480080029155047 biomass_rna_c + 0.00804860552080867 biomass_tag_c + 0.00217450511632455 biomass_vit_c --> biomass_c"
+    },
+    "EX_photon410_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon410_e --> "
+    },
+    "EX_photon430_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon430_e --> "
+    },
+    "EX_photon450_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon450_e --> "
+    },
+    "EX_photon470_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon470_e --> "
+    },
+    "EX_photon490_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon490_e --> "
+    },
+    "EX_photon510_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon510_e --> "
+    },
+    "EX_photon530_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon530_e --> "
+    },
+    "EX_photon550_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon550_e --> "
+    },
+    "EX_photon570_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon570_e --> "
+    },
+    "EX_photon590_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon590_e --> "
+    },
+    "EX_photon610_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon610_e --> "
+    },
+    "EX_photon630_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon630_e --> "
+    },
+    "EX_photon650_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon650_e --> "
+    },
+    "EX_photon670_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon670_e --> "
+    },
+    "EX_photon690_e": {
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "equation": "photon690_e --> "
+    }
+  },
+  "unmodified_fba": {
+    "status": "optimal",
+    "fba_objective_value": 0.0,
+    "fluxes": {
+      "DM_biomass_c": 0.0,
+      "biomass_frustule_c": 0.0,
+      "EX_sio4h4_e": 0.0,
+      "SIO4H4t_e": 0.0,
+      "EX_co2_e": 0.0,
+      "EX_hco3_e": 0.0,
+      "EX_o2_e": 0.0,
+      "EX_no3_e": 0.0,
+      "EX_pi_e": 0.0,
+      "PSII_u": 0.0,
+      "ATPM_c": 0.0,
+      "bof200_c": 0.0
+    },
+    "biomass_flux_per_day": 0.0
+  },
+  "published_growth_per_day": 1.54,
+  "author_notebook_replay_per_day": 1.5344086154479482,
+  "bco_dmo_746398": {
+    "status": "verified",
+    "actual_md5": "fddf1a5859093e7f41ff14030a1f85c8",
+    "expected_md5": "fddf1a5859093e7f41ff14030a1f85c8"
+  },
+  "published_recipe_on_copy": {
+    "status": "optimal",
+    "fba_objective_value": 0.06415017651314144,
+    "fluxes": {
+      "DM_biomass_c": 0.06415017651312753,
+      "biomass_frustule_c": 0.002572915277076133,
+      "EX_sio4h4_e": -0.03156850244107053,
+      "SIO4H4t_e": 0.03156850244107053,
+      "EX_co2_e": -1.3833708350869978,
+      "EX_hco3_e": 0.0,
+      "EX_o2_e": 1.9702115561445463,
+      "EX_no3_e": -0.22250899664737758,
+      "EX_pi_e": 0.3503792416165042,
+      "PSII_u": 4.384601708415615,
+      "ATPM_c": 0.0,
+      "bof200_c": 0.06415017651312752
+    },
+    "biomass_flux_per_day": 1.5396042363150606
+  },
+  "prepared_bounds": {
+    "DM_biomass_c": [
+      0.0,
+      10000
+    ],
+    "biomass_frustule_c": [
+      0.0,
+      10000.0
+    ],
+    "EX_sio4h4_e": [
+      -0.24436113197328257,
+      10000.0
+    ],
+    "SIO4H4t_e": [
+      -10000.0,
+      10000.0
+    ],
+    "EX_co2_e": [
+      -1.8166176650502734,
+      10000.0
+    ],
+    "EX_hco3_e": [
+      -1.7880112342562358,
+      10000.0
+    ],
+    "EX_o2_e": [
+      -10000,
+      10000
+    ],
+    "EX_no3_e": [
+      -0.5763234244652891,
+      10000.0
+    ],
+    "EX_pi_e": [
+      -0.11526468489305783,
+      10000.0
+    ],
+    "PSII_u": [
+      3.544929361311584,
+      4.384601708415615
+    ],
+    "ATPM_c": [
+      0.0,
+      3.715204852
+    ],
+    "bof200_c": [
+      0.0,
+      10000.0
+    ],
+    "EX_photon410_e": [
+      -58.44309486097331,
+      -58.43725055148722
+    ],
+    "EX_photon430_e": [
+      -142.032172190731,
+      -142.01796897351193
+    ],
+    "EX_photon450_e": [
+      -101.81234295952399,
+      -101.80216172522803
+    ],
+    "EX_photon470_e": [
+      -93.33545720356919,
+      -93.32612365784884
+    ],
+    "EX_photon490_e": [
+      -170.05791614005875,
+      -170.04091034844475
+    ],
+    "EX_photon510_e": [
+      -78.96822208862815,
+      -78.96032526641929
+    ],
+    "EX_photon530_e": [
+      -77.27333688455082,
+      -77.26560955086237
+    ],
+    "EX_photon550_e": [
+      -314.8887959313822,
+      -314.85730705178906
+    ],
+    "EX_photon570_e": [
+      -67.48908716521065,
+      -67.48233825649413
+    ],
+    "EX_photon590_e": [
+      -86.22747185508668,
+      -86.21884910790116
+    ],
+    "EX_photon610_e": [
+      -125.37673530628469,
+      -125.36419763275406
+    ],
+    "EX_photon630_e": [
+      -61.00119791455392,
+      -60.995097794762465
+    ],
+    "EX_photon650_e": [
+      -31.58712731502643,
+      -31.583968602294927
+    ],
+    "EX_photon670_e": [
+      -47.702110358971396,
+      -47.6973401479355
+    ],
+    "EX_photon690_e": [
+      -27.1596271470405,
+      -27.156911184325796
+    ]
+  },
+  "delta_vs_notebook_per_day": 0.005195620867112449,
+  "matches_notebook_growth_at_1e-5_per_day": false,
+  "original_model_preserved": true
+}
